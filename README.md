@@ -6,6 +6,10 @@ This miniproject investigates deforestation in the municipality of São Félix d
 * Programmatically queried and retrieved Sentinel-2 imagery directly from the Copernicus Data Space via AWS S3 (`boto3`).
 * Used `geopandas` to visualize and verify complete geographic coverage over São Félix do Xingu.
 
+<p align="center">
+  <img src="assets/task_gdf_2024.jpg" width="800">
+</p>
+
 ## Task 2: CNN Training for Pixel-Wise Classification
 * Finetuned a ResNet18 model pretrained on the BigEarthNet v2 dataset for forest segmentation using PyTorch Lightning.
 * Implementation of a machine learning (ML) pipeline utilizing custom DataModules and data augmentation techniques.
