@@ -7,7 +7,7 @@ This miniproject investigates deforestation in the municipality of São Félix d
 * Used `geopandas` to visualize and verify complete geographic coverage over São Félix do Xingu.
 
 <p align="center">
-  <img src="assets/task_gdf_2024.jpg" width="800">
+  <img src="assets/task_gdf_2024.jpg?" width="800">
 </p>
 
 ## Task 2: CNN Training for Pixel-Wise Classification
